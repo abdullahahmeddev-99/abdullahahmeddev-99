@@ -4,6 +4,10 @@
 
 I'm passionate about Artificial Intelligence and Machine Learning, with a strong interest in building intelligent solutions and exploring emerging technologies. I enjoy turning theoretical knowledge into practical experience through hands-on projects while continuously developing my programming and problem-solving skills.
 
+### 📄 Resume
+
+[View My CV](https://drive.google.com/file/d/1bhcvGi0JWLTkTcCZf0weK-az0wDtOsvx/view?usp=sharing)
+
 ---
 
 ### 🛠️ Technical Skills
@@ -30,12 +34,12 @@ A desktop restaurant management application developed using C++ and Qt6, featuri
 
 ### 🌱 Currently Learning
 
-Continuously expanding my knowledge of Artificial Intelligence and Machine Learning, exploring different areas of the field, learning new technologies, and developing my skills through continuous learning and practical projects.
+Exploring the field of Artificial Intelligence, building a deeper understanding of its concepts, and strengthening my technical foundation through continuous practice and hands-on experience.
 
 ### 🌍 Languages
 
-- **Arabic:** Native
-- **English**
+- **Arabic :** Native
+- **English :** Intermediate
 
 ---
 
